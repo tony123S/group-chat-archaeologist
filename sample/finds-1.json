@@ -1,0 +1,21 @@
+{
+  "review_through": "M0022",
+  "finds": [
+    { "topic": "Venue", "claim": "Reunion dinner is at Ah Ma's house, Fri 5 Feb, 7pm",
+      "proposal": { "msg": "M0001", "quote": "reunion dinner at Ah Ma's house, 7pm?" },
+      "agreements": [ { "msg": "M0002", "quote": "Boleh, rumah Ah Ma paling senang" }, { "msg": "M0003", "quote": "可以，在阿嬷家" }, { "msg": "M0004", "quote": "Ok I will be there" } ] },
+    { "topic": "Food budget", "claim": "RM80 per person, kids free",
+      "proposal": { "msg": "M0007", "quote": "let's collect RM80 per person, kids free" },
+      "agreements": [ { "msg": "M0008", "quote": "RM80 ok" }, { "msg": "M0009", "quote": "好，RM80 没问题" } ] },
+    { "topic": "Menu", "claim": "Have steamboat this year",
+      "proposal": { "msg": "M0010", "quote": "How about steamboat this year?" },
+      "agreements": [ { "msg": "M0014", "quote": "Steamboat sounds nice" } ] },
+    { "topic": "Gifts", "claim": "Gift exchange with an RM50 limit",
+      "proposal": { "msg": "M0015", "quote": "Gift exchange tahun ini, limit RM50?" },
+      "agreements": [ { "msg": "M0016", "quote": "RM50 good" } ],
+      "objections": [ { "msg": "M0017", "quote": "我觉得不要交换礼物了" } ] },
+    { "topic": "Food budget", "claim": "RM100 per person", "supersedes": "F002",
+      "proposal": { "msg": "M0019", "quote": "can we make it RM100 per person?" },
+      "agreements": [ { "msg": "M0020", "quote": "RM100 ok" }, { "msg": "M0021", "quote": "Ok lah RM100" } ] }
+  ]
+}
